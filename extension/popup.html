@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthLens</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🔍 TruthLens</h1>
+            <p class="tagline">AI-Powered Fact Verification</p>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <textarea 
+                id="claimInput" 
+                placeholder="Paste a claim to verify, or select text on the page and click 'Verify Selection'"
+                rows="4"
+            ></textarea>
+            
+            <div class="button-group">
+                <button id="verifyBtn" class="btn btn-primary">
+                    Verify Claim
+                </button>
+                <button id="verifySelectionBtn" class="btn btn-secondary">
+                    Verify Selection
+                </button>
+            </div>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state hidden">
+            <div class="spinner"></div>
+            <p>Analyzing claim and gathering evidence...</p>
+        </div>
+
+        <!-- Results Section -->
+        <div id="resultsSection" class="results-section hidden">
+            <!-- Verdict Badge -->
+            <div id="verdictBadge" class="verdict-badge">
+                <span class="verdict-icon">✓</span>
+                <span class="verdict-text">Likely Real</span>
+                <span class="confidence-score">85%</span>
+            </div>
+
+            <!-- Explanation -->
+            <div class="explanation">
+                <h3>Analysis</h3>
+                <p id="explanationText"></p>
+            </div>
+
+            <!-- Reasoning Steps -->
+            <div class="reasoning">
+                <h3>How We Verified This</h3>
+                <ol id="reasoningSteps"></ol>
+            </div>
+
+            <!-- Evidence Sources -->
+            <div class="evidence">
+                <h3>Sources Consulted</h3>
+                <div id="evidenceList"></div>
+            </div>
+
+            <!-- Warnings -->
+            <div id="warningsSection" class="warnings hidden">
+                <h3>⚠️ Warnings</h3>
+                <ul id="warningsList"></ul>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="disclaimer">
+                <small id="disclaimerText"></small>
+            </div>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="error-state hidden">
+            <p class="error-message">❌ <span id="errorMessage"></span></p>
+            <button id="retryBtn" class="btn btn-secondary">Try Again</button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <a href="#" id="settingsLink">Settings</a>
+            <a href="#" id="aboutLink">About</a>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

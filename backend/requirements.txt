@@ -1,0 +1,36 @@
+# TruthLens Backend Requirements
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP & Async
+aiohttp==3.9.1
+httpx==0.25.2
+
+# AI/ML
+transformers==4.36.0
+torch==2.1.1
+sentence-transformers==2.2.2
+accelerate==0.25.0
+
+# NLP & Language Detection
+langdetect==1.0.9
+
+# Utilities
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# Caching (Optional)
+redis==5.0.1
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Development
+black==23.12.0
+flake8==6.1.0
